@@ -1,4 +1,4 @@
-module SDL3 [system] {
+module CSDL3 [system] {
     header "SDL3/SDL.h"
     export *
 }
